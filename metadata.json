@@ -1,0 +1,6 @@
+{
+  "name": "FleetSync Driver App",
+  "description": "Mobile field reporting, real-time GPS location tracking, and dispatch communication app for FleetSync truck drivers and fleet operations.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

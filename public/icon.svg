@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#14532D"/>
+  <rect x="28" y="28" width="456" height="456" rx="88" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="6"/>
+  <!-- Stylized truck silhouette -->
+  <g fill="#FFFFFF" transform="translate(88, 128)">
+    <!-- Trailer -->
+    <rect x="0" y="0" width="214" height="104" rx="14"/>
+    <!-- Cab -->
+    <path d="M226 30 H282 C292 30 301 35 307 43 L334 78 C337 82 338 87 338 92 V104 H226 V30 Z"/>
+    <!-- Windshield cutout -->
+    <path d="M242 46 H279 C284 46 289 49 292 53 L309 75 H242 V46 Z" fill="#14532D"/>
+    <!-- Wheels -->
+    <circle cx="56" cy="116" r="24" fill="#14532D"/>
+    <circle cx="56" cy="116" r="14" fill="#FFFFFF"/>
+    <circle cx="176" cy="116" r="24" fill="#14532D"/>
+    <circle cx="176" cy="116" r="14" fill="#FFFFFF"/>
+    <circle cx="288" cy="116" r="24" fill="#14532D"/>
+    <circle cx="288" cy="116" r="14" fill="#FFFFFF"/>
+    <!-- Chassis accent bar -->
+    <rect x="0" y="96" width="338" height="10" rx="5"/>
+  </g>
+  <!-- Crisp FS monogram -->
+  <text x="256" y="398" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="800" font-size="146" letter-spacing="-4" fill="#FFFFFF">FS</text>
+  <rect x="136" y="420" width="240" height="8" rx="4" fill="#4ADE80"/>
+</svg>
